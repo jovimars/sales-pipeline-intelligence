@@ -1,4 +1,6 @@
-# Sales Pipeline Intelligence Skill
+name: Sales Pipeline Intelligence
+description: Analyze B2B CRM exports to detect deal risks, stale opportunities, MEDDIC gaps, forecast risks, priorities, and next-best actions, then produce pipeline reports and follow-up drafts.
+---
 
 ## Purpose
 Analyze structured B2B sales-pipeline exports and turn them into decision-ready intelligence. The skill is designed around the workflow **import → diagnose → prioritize → act → report**, not generic data summarization.
