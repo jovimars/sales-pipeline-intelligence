@@ -1,0 +1,11 @@
+{
+  "skill": {
+    "name": "sales-pipeline-intelligence",
+    "version": "1.0.0"
+  },
+  "defaults": {
+    "output_mode": "executive",
+    "evidence_policy": "strict",
+    "missing_data_policy": "unknown_not_inferred"
+  }
+}
